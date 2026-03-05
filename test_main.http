@@ -1,11 +1,36 @@
 # Test your FastAPI endpoints
 
 GET http://127.0.0.1:8000/
+Accept: text/html
+
+###
+
+GET http://127.0.0.1:8000/dashboard
+Accept: text/html
+
+###
+
+GET http://127.0.0.1:8000/api
 Accept: application/json
 
 ###
 
-GET http://127.0.0.1:8000/hello/User
+GET http://127.0.0.1:8000/api/overview
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/api/feeders
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/api/alarms
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/api/energy/daily
 Accept: application/json
 
 ###
